@@ -9,8 +9,17 @@
     "0x63425355",
     "0x69425355"
   ],
-  "latest": "0.3.3",
+  "latest": "0.3.4",
   "releases": [
+    {
+      "version": "0.3.4",
+      "path": "v0.3.4",
+      "filename": "plugin.bin",
+      "sha256": "9cebdd3e2476ce31f0008f37bdb9e7bca24b5b55f408961f2612ecacf5e1d73b",
+      "api_version": 1,
+      "plugin_type": "system",
+      "min_fw_version": "0.8.1"
+    },
     {
       "version": "0.3.3",
       "path": "v0.3.3",

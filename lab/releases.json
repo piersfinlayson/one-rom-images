@@ -1,27 +1,128 @@
 {
   "version": 1,
   "latest": {
-    "no-board": "0.4.1",
-    "fire-24-a": "0.4.1",
-    "fire-24-c": "0.4.1",
-    "fire-24-d": "0.4.1",
-    "fire-24-e": "0.4.1",
-    "fire-24-eadb01": "0.4.1",
-    "fire-24-f": "0.4.1",
-    "fire-24-g": "0.4.1",
-    "fire-24-usb-b": "0.4.1",
-    "fire-28-a": "0.4.1",
-    "fire-28-b": "0.4.1",
-    "fire-28-c": "0.4.1",
-    "fire-28-d": "0.4.1",
-    "fire-32-a": "0.4.1",
-    "fire-32-b": "0.4.1",
-    "fire-32-c": "0.4.1",
-    "fire-40-a": "0.4.1",
-    "fire-40-b": "0.4.1",
-    "fire-40-c": "0.4.1"
+    "no-board": "0.4.2",
+    "fire-24-a": "0.4.2",
+    "fire-24-c": "0.4.2",
+    "fire-24-d": "0.4.2",
+    "fire-24-e": "0.4.2",
+    "fire-24-eadb01": "0.4.2",
+    "fire-24-f": "0.4.2",
+    "fire-24-g": "0.4.2",
+    "fire-24-usb-b": "0.4.2",
+    "fire-28-a": "0.4.2",
+    "fire-28-b": "0.4.2",
+    "fire-28-c": "0.4.2",
+    "fire-28-d": "0.4.2",
+    "fire-32-a": "0.4.2",
+    "fire-32-b": "0.4.2",
+    "fire-32-c": "0.4.2",
+    "fire-40-a": "0.4.2",
+    "fire-40-b": "0.4.2",
+    "fire-40-c": "0.4.2"
   },
   "releases": [
+    {
+      "version": "0.4.2",
+      "path": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2",
+      "boards": [
+        {
+          "name": "no-board",
+          "filename": "onerom-lab-no-board-0.4.2.bin",
+          "sha256": "63ffe0a7c0a246553979961f0b8ef91b7739e0986fdfe4893df7d45afc32df03"
+        },
+        {
+          "name": "fire-24-a",
+          "filename": "onerom-lab-fire-24-a-0.4.2.bin",
+          "sha256": "1ac7fe0a76309fc0dbeef5f58e6c1c00d4176ddc5e980f4533a261ba5a935780"
+        },
+        {
+          "name": "fire-24-c",
+          "filename": "onerom-lab-fire-24-c-0.4.2.bin",
+          "sha256": "c446125cf8ddecda06919c8bb375f894ce86005556f4627ff95011498fb69c9d"
+        },
+        {
+          "name": "fire-24-d",
+          "filename": "onerom-lab-fire-24-d-0.4.2.bin",
+          "sha256": "cf3d0abc9eda2a924a6b5f776c06042f2a603714629eed47e8be5ec1ffd293be"
+        },
+        {
+          "name": "fire-24-e",
+          "filename": "onerom-lab-fire-24-e-0.4.2.bin",
+          "sha256": "07af0b0055de75fd14c3e029a7334fae640c93c08901875cfc14adb7007bdcb4"
+        },
+        {
+          "name": "fire-24-eadb01",
+          "filename": "onerom-lab-fire-24-eadb01-0.4.2.bin",
+          "sha256": "466c16e75fcb5d0758efa6c5b46d3afcaaff45b593cb273bda217a5ee2da3a59"
+        },
+        {
+          "name": "fire-24-f",
+          "filename": "onerom-lab-fire-24-f-0.4.2.bin",
+          "sha256": "5214db1db1a69769f434f76d3dba26fdcce10f8716a43e280fe588561d9cefea"
+        },
+        {
+          "name": "fire-24-g",
+          "filename": "onerom-lab-fire-24-g-0.4.2.bin",
+          "sha256": "91ff10afa47767bbcd9f5254b4107dac016e53a351a0845e38c48cb42d8701fd"
+        },
+        {
+          "name": "fire-24-usb-b",
+          "filename": "onerom-lab-fire-24-usb-b-0.4.2.bin",
+          "sha256": "c07edb3f95e9c71ce74c28600135d89921ba0a0a4742853f10b8a8eebb0725b4"
+        },
+        {
+          "name": "fire-28-a",
+          "filename": "onerom-lab-fire-28-a-0.4.2.bin",
+          "sha256": "020f28b7754a4746bf6246e526e25f82f5fb86e606515e40ad6c1084e75ec1dd"
+        },
+        {
+          "name": "fire-28-b",
+          "filename": "onerom-lab-fire-28-b-0.4.2.bin",
+          "sha256": "e3a963b0b63244261c8d64c9222870a8f31c5865b48e0f0f8a69155aac88e918"
+        },
+        {
+          "name": "fire-28-c",
+          "filename": "onerom-lab-fire-28-c-0.4.2.bin",
+          "sha256": "9d74c2cdfde7ee609dd12cf0d61c01d02d8a14dee47933fdb3daeb651ebc4973"
+        },
+        {
+          "name": "fire-28-d",
+          "filename": "onerom-lab-fire-28-d-0.4.2.bin",
+          "sha256": "438176682f25a26ca3d94c6c4d97f27a9c03dd6051eb4abe02e8113625baf57d"
+        },
+        {
+          "name": "fire-32-a",
+          "filename": "onerom-lab-fire-32-a-0.4.2.bin",
+          "sha256": "18c344b80a60dc41d911ef309e28e33e92e6470e61c9061d9cf70ff60c86e7d6"
+        },
+        {
+          "name": "fire-32-b",
+          "filename": "onerom-lab-fire-32-b-0.4.2.bin",
+          "sha256": "3fae58845744207d057cd912c17351cfe54b496a2f7ff15aca91f4d91ada3d9f"
+        },
+        {
+          "name": "fire-32-c",
+          "filename": "onerom-lab-fire-32-c-0.4.2.bin",
+          "sha256": "8d1dca3c6db5c82d94060d4d6ce6981e6ed0c4cd410ea42a20a67844ca92e80d"
+        },
+        {
+          "name": "fire-40-a",
+          "filename": "onerom-lab-fire-40-a-0.4.2.bin",
+          "sha256": "ad7211df532de178070aed37eb4976f7e4515ae2ed7d6999ec204f80770c7e9b"
+        },
+        {
+          "name": "fire-40-b",
+          "filename": "onerom-lab-fire-40-b-0.4.2.bin",
+          "sha256": "d5ec880f8649b6a480d4b070629dc409a0324dcc86053ad9ce6d31dc5dcc6681"
+        },
+        {
+          "name": "fire-40-c",
+          "filename": "onerom-lab-fire-40-c-0.4.2.bin",
+          "sha256": "626e5c2d2c0f52cb8fc14cced79ec457424e3c85de2c8ac140dd727d31137114"
+        }
+      ]
+    },
     {
       "version": "0.4.1",
       "path": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1",

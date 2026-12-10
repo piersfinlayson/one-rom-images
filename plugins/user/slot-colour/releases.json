@@ -1,12 +1,21 @@
 {
   "version": 1,
   "display_name": "One ROM Slot Colour",
-  "description": "Lights One ROM's RGB LED based on the booted ROM image",
+  "description": "Lights One ROM's RGB LED based on the active ROM image",
   "author": "Piers Finlayson",
   "source": "https://github.com/piersfinlayson/one-rom",
   "license": "MIT",
-  "latest": "0.1.1",
+  "latest": "0.1.2",
   "releases": [
+    {
+      "version": "0.1.2",
+      "path": "v0.1.2",
+      "filename": "plugin.bin",
+      "sha256": "2cd16c2e2887968397de2672c326fd0fc56b0ba35b11d6a2cba17655f356be0f",
+      "api_version": 1,
+      "plugin_type": "user",
+      "min_fw_version": "0.7.2"
+    },
     {
       "version": "0.1.1",
       "path": "v0.1.1",

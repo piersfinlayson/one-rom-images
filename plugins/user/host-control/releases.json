@@ -5,8 +5,17 @@
   "author": "Piers Finlayson",
   "source": "https://github.com/piersfinlayson/one-rom",
   "license": "MIT",
-  "latest": "0.1.7",
+  "latest": "0.1.8",
   "releases": [
+    {
+      "version": "0.1.8",
+      "path": "v0.1.8",
+      "filename": "plugin.bin",
+      "sha256": "2b1a28fc1d4483e14f0648c1afebe22c92519c7abfa361fab504a094c87077fc",
+      "api_version": 1,
+      "plugin_type": "user",
+      "min_fw_version": "0.8.2"
+    },
     {
       "version": "0.1.7",
       "path": "v0.1.7",

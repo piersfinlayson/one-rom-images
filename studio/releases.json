@@ -1,14 +1,50 @@
 {
   "version": 1,
   "latest": {
-    "x86_64-pc-windows-msvc": "0.2.6",
-    "x86_64-unknown-linux-gnu": "0.2.6",
-    "aarch64-unknown-linux-gnu": "0.2.6",
-    "universal-apple-darwin": "0.2.6",
-    "aarch64-pc-windows-msvc": "0.2.6",
-    "arm-unknown-linux-gnueabihf": "0.2.6"
+    "x86_64-pc-windows-msvc": "0.2.7",
+    "x86_64-unknown-linux-gnu": "0.2.7",
+    "aarch64-unknown-linux-gnu": "0.2.7",
+    "universal-apple-darwin": "0.2.7",
+    "aarch64-pc-windows-msvc": "0.2.7",
+    "arm-unknown-linux-gnueabihf": "0.2.7"
   },
   "releases": [
+    {
+      "version": "0.2.7",
+      "path": "v0.2.7",
+      "platforms": [
+        {
+          "target": "aarch64-pc-windows-msvc",
+          "filename": "onerom-studio_0.2.7_arm64-setup.exe",
+          "sha256": "603e71a991eb5ed5565e5d91c1f320eda04e2dba2340a5efa7477656253b0f18"
+        },
+        {
+          "target": "aarch64-unknown-linux-gnu",
+          "filename": "onerom-studio_0.2.7-1_arm64.deb",
+          "sha256": "41dcfef972ae71c7495234385534daf64a3e8e1410311b50cd9b4fc9cc1aebd7"
+        },
+        {
+          "target": "arm-unknown-linux-gnueabihf",
+          "filename": "onerom-studio_0.2.7-1_armhf.deb",
+          "sha256": "991c55d664332c67837474917b323fed859e770c17ac785cc7bc735e754ff181"
+        },
+        {
+          "target": "universal-apple-darwin",
+          "filename": "One ROM Studio_0.2.7.dmg",
+          "sha256": "4d731c077a77216ffb8d6eb644aff038aaa1b87ab8d5353d969b45e75a05b77d"
+        },
+        {
+          "target": "x86_64-pc-windows-msvc",
+          "filename": "onerom-studio_0.2.7_x64-setup.exe",
+          "sha256": "df8b8347669db01af7214ea98528694e96df4ac7a97fd809eaccf8424eae084f"
+        },
+        {
+          "target": "x86_64-unknown-linux-gnu",
+          "filename": "onerom-studio_0.2.7-1_amd64.deb",
+          "sha256": "064aaf3fdebde93b763733b0b7d6e11b28f2ac86448e965786eacecf65a9086a"
+        }
+      ]
+    },
     {
       "version": "0.2.6",
       "path": "v0.2.6",

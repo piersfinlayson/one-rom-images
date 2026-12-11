@@ -20,6 +20,56 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "trs80-vcr-cmd",
+            "name": "TRS-80 Model I Virtual Cassette Recorder (CMD)",
+            "description": "Use One ROM as a virtual cassette recorder (CMD version)",
+            "machine": "trs80-model1",
+            "source": "https://github.com/piersfinlayson/rom-bus-control-protocol/tree/main/reference/host/z80/trs80-vcr/cmd",
+            "latest": "v0.1.0",
+            "versions": [
+                {
+                    "version": "v0.1.0",
+                    "files": [
+                        {
+                            "file": "casdrv.cmd",
+                            "sha256": "4bbccf7cb49b204b077f72937ed212629d464b4ccf0772504d750a5a9455be03"
+                        },
+                        {
+                            "file": "cassette_server.py",
+                            "sha256": "b98630f7dbad17842ff959e4d7dcfd89418bde6f8acd0732a69a3abcf1f38da9"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "trs80-vcr-rom",
+            "name": "TRS-80 Model I Virtual Cassette Recorder (ROM)",
+            "description": "Use One ROM as a virtual cassette recorder (ROM version)",
+            "machine": "trs80-model1",
+            "source": "https://github.com/piersfinlayson/rom-bus-control-protocol/tree/main/reference/host/z80/trs80-vcr/rom",
+            "latest": "v0.1.0",
+            "versions": [
+                {
+                    "version": "v0.1.0",
+                    "files": [
+                        {
+                            "file": "image1.hex",
+                            "sha256": "4d6748d8f1aad9f7e98c607cf4a4ae27dbaf4e89690298d750375dfd6f19b383"
+                        },
+                        {
+                            "file": "image2.hex",
+                            "sha256": "8f5a9f5e613e61c08ff6fa7fb909ca0f8fad740453204c0bbeded302da5b91da"
+                        },
+                        {
+                            "file": "make_images.py",
+                            "sha256": "420e2fda77d3db43ee26b80cf656aa3760b5cdd3ceee5d63dce1a76c35196f9e"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }

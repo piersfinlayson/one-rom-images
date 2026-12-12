@@ -66,6 +66,10 @@
                         {
                             "file": "make_images.py",
                             "sha256": "420e2fda77d3db43ee26b80cf656aa3760b5cdd3ceee5d63dce1a76c35196f9e"
+                        },
+                        {
+                            "file": "cassette_server.py",
+                            "sha256": "b98630f7dbad17842ff959e4d7dcfd89418bde6f8acd0732a69a3abcf1f38da9"
                         }
                     ]
                 }

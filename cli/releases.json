@@ -1,14 +1,50 @@
 {
   "version": 1,
   "latest": {
-    "x86_64-pc-windows-msvc": "0.7.1",
-    "x86_64-unknown-linux-gnu": "0.7.1",
-    "aarch64-unknown-linux-gnu": "0.7.1",
-    "universal-apple-darwin": "0.7.1",
-    "aarch64-pc-windows-msvc": "0.7.1",
-    "arm-unknown-linux-gnueabihf": "0.7.1"
+    "x86_64-pc-windows-msvc": "0.7.2",
+    "x86_64-unknown-linux-gnu": "0.7.2",
+    "aarch64-unknown-linux-gnu": "0.7.2",
+    "universal-apple-darwin": "0.7.2",
+    "aarch64-pc-windows-msvc": "0.7.2",
+    "arm-unknown-linux-gnueabihf": "0.7.2"
   },
   "releases": [
+    {
+      "version": "0.7.2",
+      "path": "v0.7.2",
+      "platforms": [
+        {
+          "target": "aarch64-pc-windows-msvc",
+          "filename": "onerom-cli-win-0.7.2-arm64.zip",
+          "sha256": "8ecb91b049769c91c1913d26eb4f5b8f4e9e217d1088234e055baa58df01d3d9"
+        },
+        {
+          "target": "aarch64-unknown-linux-gnu",
+          "filename": "onerom-cli_0.7.2-1_arm64.deb",
+          "sha256": "467fd428867d03fe6d2dbe80ae5c408999275124137e8fcc5d3b3f666a2a84d2"
+        },
+        {
+          "target": "arm-unknown-linux-gnueabihf",
+          "filename": "onerom-cli_0.7.2-1_armhf.deb",
+          "sha256": "0cf39a6d441c4d39ca74075f4aefa38221d18043b04fc5cb6cc0042ea649e1ba"
+        },
+        {
+          "target": "universal-apple-darwin",
+          "filename": "onerom-cli-mac-0.7.2.zip",
+          "sha256": "9a7eb9b89c108976b588890eee9be1422c96f8691203fec05c898fc566842b9c"
+        },
+        {
+          "target": "x86_64-pc-windows-msvc",
+          "filename": "onerom-cli-win-0.7.2-x86_64.zip",
+          "sha256": "690c28926d4c3754143972ef5c148b0d05c8e1cd60fdd196a30ce3be79b5f506"
+        },
+        {
+          "target": "x86_64-unknown-linux-gnu",
+          "filename": "onerom-cli_0.7.2-1_amd64.deb",
+          "sha256": "20bc4b6416982f62f899abffea50eebf40d28ae88446a58f4c07a3e1e3c358a7"
+        }
+      ]
+    },
     {
       "version": "0.7.1",
       "path": "v0.7.1",

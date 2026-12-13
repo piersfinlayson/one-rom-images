@@ -16,31 +16,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.8_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.8/onerom-studio_0.2.8_arm64-setup.exe",
           "sha256": "e9f6813548f818e16de166b3c8e168b60b5f9dbabbcf736f1a8c8cf34356ff42"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.8-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.8/onerom-studio_0.2.8-1_arm64.deb",
           "sha256": "a19bc2aa6d1e49a6de1fef6f436419b05b596683a86ded016269cf43d7d0f3bd"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-studio_0.2.8-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.8/onerom-studio_0.2.8-1_armhf.deb",
           "sha256": "88a3465e4ac52d48e23afc059ae6d0ce3c2562f2614f5ab736d6721213cc6f37"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.8.dmg",
+          "filename": "One_ROM_Studio_0.2.8.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.8/One_ROM_Studio_0.2.8.dmg",
           "sha256": "1f630e698e2673f48d802da60dcb7f52308f99bcc7870e5dcbc7e90f6355d013"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.8_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.8/onerom-studio_0.2.8_x64-setup.exe",
           "sha256": "3ee96506841b490c91a530e8f1b4d96983bd48cde7bcc72fd282cc63f871789d"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.8-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.8/onerom-studio_0.2.8-1_amd64.deb",
           "sha256": "ee61aa6bb5c40cd62613d885061c1e81f4faedbe364c0f90cf554c511099fb1a"
         }
       ]
@@ -52,31 +58,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.7_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.7_arm64-setup.exe",
           "sha256": "603e71a991eb5ed5565e5d91c1f320eda04e2dba2340a5efa7477656253b0f18"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.7-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.7-1_arm64.deb",
           "sha256": "41dcfef972ae71c7495234385534daf64a3e8e1410311b50cd9b4fc9cc1aebd7"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-studio_0.2.7-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.7-1_armhf.deb",
           "sha256": "991c55d664332c67837474917b323fed859e770c17ac785cc7bc735e754ff181"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.7.dmg",
+          "filename": "One_ROM_Studio_0.2.7.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.7.dmg",
           "sha256": "4d731c077a77216ffb8d6eb644aff038aaa1b87ab8d5353d969b45e75a05b77d"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.7_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.7_x64-setup.exe",
           "sha256": "df8b8347669db01af7214ea98528694e96df4ac7a97fd809eaccf8424eae084f"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.7-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.7-1_amd64.deb",
           "sha256": "064aaf3fdebde93b763733b0b7d6e11b28f2ac86448e965786eacecf65a9086a"
         }
       ]
@@ -88,31 +100,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.6_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.6_arm64-setup.exe",
           "sha256": "50fca67f075539e6ea4722e0800f2c867c2e3b897dd76e1c30792015ce8de262"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.6-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.6-1_arm64.deb",
           "sha256": "104154514a60c685598e30da6bd81e92ca37038c1fec83cecabe4c2d68d1fd8b"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-studio_0.2.6-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.6-1_armhf.deb",
           "sha256": "c17a825c60de055180a2a2e2c9efe3de0f09f1b4356cc34c5a0b37043eccb2d9"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.6.dmg",
+          "filename": "One_ROM_Studio_0.2.6.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.6.dmg",
           "sha256": "1ab538eb8dc1c8b1f521aad74c4aa33016b0c548dcc3586f329fb2d33eac47f0"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.6_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.6_x64-setup.exe",
           "sha256": "c5724735cdca42424f7a69a7a4d0ab8731e1977f858687ed71cbbd7e32103721"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.6-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.6-1_amd64.deb",
           "sha256": "937b4e846c53841db22786550f8c0f9a62f04b6ba9cc935cce4f4662c69b938e"
         }
       ]
@@ -124,26 +142,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.5_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.5_arm64-setup.exe",
           "sha256": "dc1fd350e36e1ccd3fa81e07512b12dc4479fcb47448b0fc05beba2c990accd5"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.5-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.5-1_arm64.deb",
           "sha256": "fccbe94cb4bd2f8f43f256b6891d6654973506c5f0f2e41876ef890c1014004b"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.5.dmg",
+          "filename": "One_ROM_Studio_0.2.5.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.5.dmg",
           "sha256": "2ae99871bc5201160dbacd8bb10d60158560bee1f2f0f4b4c41e5037aa05fcc7"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.5_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.5_x64-setup.exe",
           "sha256": "206700df68898dfa276945c0a20e020d3f182d4db675cda45835bc87dca6cc78"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.5-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.5-1_amd64.deb",
           "sha256": "bfb0aad9a41f4747d0ad90f6c97afdf1aec97413e3706435de6423791c3de415"
         }
       ]
@@ -155,26 +178,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.4_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.4_arm64-setup.exe",
           "sha256": "26064738f18609f047b2597f7896c80d6eeca16362d62f819c903042524087fd"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.4-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.4-1_arm64.deb",
           "sha256": "3d7430ffca43b9e3f77dae871c732c78fc7c8a3954da50611a3ce444d7e61533"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.4.dmg",
+          "filename": "One_ROM_Studio_0.2.4.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.4.dmg",
           "sha256": "17383209026acc96bfd1d4bd393f6bf88c17e5821451b47a727604ecc85ea3df"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.4_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.4_x64-setup.exe",
           "sha256": "df343801b82f68ae3e4285b4fffdf5cdbf1fcc827f0511ac3eadf5b653aedd35"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.4-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.4-1_amd64.deb",
           "sha256": "ffcd10ca8d311367976ecfdb8bd95f01bfec2766d2f70496bdbeb148e7a3794d"
         }
       ]
@@ -186,26 +214,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.3_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.3_arm64-setup.exe",
           "sha256": "e972e243999ec99afcd5526025c80e2613d62a9385167628ee2221f6c33c7c59"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.3-2_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.3-2_arm64.deb",
           "sha256": "80064be7dc89b84f13e15f669906d6bc519fc8291c1bb5b2cb5800e8809cb8ec"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.3.dmg",
+          "filename": "One_ROM_Studio_0.2.3.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.3.dmg",
           "sha256": "73f558a9f2fa64acc6ad919ca0a7e201fe7fe83e7128eb2378cf9d9bbea2600a"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.3_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.3_x64-setup.exe",
           "sha256": "b24fcdf1ac30e9822acd4972c927794280f566ac6bdb3a89ef44f4dd7714d6e7"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.3-2_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.3-2_amd64.deb",
           "sha256": "1fd5bee4938b6259ce04052337b3961f9a67ad181e5754f7e72314e2f09dde47"
         }
       ]
@@ -217,26 +250,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.2_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.2_arm64-setup.exe",
           "sha256": "633885a03d38cf7ce3b32004171907e52d52699905449e512c561cc4b2621eb7"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.2-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.2-1_arm64.deb",
           "sha256": "546e0487597aa8c6e17680d25d350664d99eb33f2604462f75b154b3461394a2"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.2.dmg",
+          "filename": "One_ROM_Studio_0.2.2.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.2.dmg",
           "sha256": "05dd0cb37906375a910eee7a76fffcbccb05de0eaa28cfa71ec1612db95a47c2"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.2_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.2_x64-setup.exe",
           "sha256": "afdea0d8297e8c3b56aebad6caac67073ed471d0c30a6c1e12795f3d2ae80691"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.2-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.2-1_amd64.deb",
           "sha256": "2b7a56348312d81af9e963d1300c3ad0630965f37e1dbeea28d8b0307443938d"
         }
       ]
@@ -248,26 +286,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.1_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.1_arm64-setup.exe",
           "sha256": "f64265803cf97f5095465d5a6a12fa1d513a793b2b2fbf70a624da84825d9e7f"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.1-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.1-1_arm64.deb",
           "sha256": "9b7ffce53bb7dbf3f060b8cf06dd1615408bb540cf681236cd56c2e8d505c746"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.1.dmg",
+          "filename": "One_ROM_Studio_0.2.1.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.1.dmg",
           "sha256": "87c1d29463136ea6ed8eb28dad7060e348ba418635cfc3b67393345211132e8e"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.1_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.1_x64-setup.exe",
           "sha256": "080109ed7a82a449f28ff4bb2c935c892680af04b0c56385fc8672c18d7b8c90"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.1-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.1-1_amd64.deb",
           "sha256": "0453fb499024f78a866e542193c92b9a31554c79626f2e2be80bed76f01eab33"
         }
       ]
@@ -279,26 +322,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.0_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.0_arm64-setup.exe",
           "sha256": "0b8c2aa4a5c57ee41dc2878486b0a1de592657c01c34a43ce088250a725eab44"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.0-1_arm64.deb",
           "sha256": "a88e261edb783976c064f28bf6cee978dec751aaaf7a9607aa9412553ed93dba"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.2.0.dmg",
+          "filename": "One_ROM_Studio_0.2.0.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.2.0.dmg",
           "sha256": "cf4b5c62bcf9167fa287462a26079393c6bbb58f2dc2667bf46b95521c0c9f04"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.2.0_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.0_x64-setup.exe",
           "sha256": "bfbe350fb1642d44f527a9429ab4c70836a459e8a1be0c5f911487739f262271"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.2.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.2.0-1_amd64.deb",
           "sha256": "0178324ddc51eb7357390190f65c45e72cefdb606acbacbbcf13522e11cd025d"
         }
       ]
@@ -310,26 +358,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.23_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.23_arm64-setup.exe",
           "sha256": "b4aa66b4b419e516439a76f50c9724eaee215a7221d377d535a074ec838a54e5"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.23-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.23-1_arm64.deb",
           "sha256": "d6a819033e3d0b1365b2310ffc92aa36b3854ceb5a2036b31ad2c9e41bc9fb1b"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.23.dmg",
+          "filename": "One_ROM_Studio_0.1.23.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.23.dmg",
           "sha256": "6bf84b77b9e104787909d9959e9801ddeab85086ca84c7467833754e29074307"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.23_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.23_x64-setup.exe",
           "sha256": "32f3aa8ced542c3115f974e3286969cd42e1986287da5b2a5e7c7c3cd22355e9"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.23-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.23-1_amd64.deb",
           "sha256": "f542aaac35dbb1bd8d796154fba1e685d6f170862dc3d9ff0b275482ddc11e30"
         }
       ]
@@ -341,26 +394,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.22_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.22_arm64-setup.exe",
           "sha256": "5c3c888902e223bbea602e4db20643ae4cb72c823e22144476d4f7eb15c88203"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.22-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.22-1_arm64.deb",
           "sha256": "4d7bd51ccc6e83b67611730976ebf69a8aef9994e0c4adc696ae524c78e4d1aa"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.22.dmg",
+          "filename": "One_ROM_Studio_0.1.22.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.22.dmg",
           "sha256": "4addd94b5225c2d382d753ae8b26bd5ae1028c71093282a937ca8e1b0eebc15f"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.22_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.22_x64-setup.exe",
           "sha256": "9d7be636ebb145db43f087dc4a1471deb216054c6c33b3fd4c8a0644dcf012af"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.22-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.22-1_amd64.deb",
           "sha256": "1e1544440aebefbd967f4a571cc76a6b90ea5038dbe217ce6da921e6f2f9a07d"
         }
       ]
@@ -372,26 +430,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.21_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.21_arm64-setup.exe",
           "sha256": "d9a745ef8d0d8b95e3c44ef604207a06c0c5a98c74e29571a0249d23f41e3963"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.21-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.21-1_arm64.deb",
           "sha256": "9b88aa1c9996ea5065051d50e064078079fb92e82b7a61aba81172421f9065dd"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.21.dmg",
+          "filename": "One_ROM_Studio_0.1.21.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.21.dmg",
           "sha256": "b1239090d70d014cae477b26a5d5cef29d9f5ea806cbb9d4735eedf009d91d3e"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.21_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.21_x64-setup.exe",
           "sha256": "ebab8654b8308c4acbcc167db1c86ef6501f2e597a8de65b7b639abbbdfdf0c2"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.21-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.21-1_amd64.deb",
           "sha256": "5332478775151be7097dffd767d1bcf5d767b3fcf094e006e687bc4c74ef608d"
         }
       ]
@@ -403,26 +466,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.20_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.20_arm64-setup.exe",
           "sha256": "340116accc209d4523e8967da2cf3d7f94d2fcb30be9886643d5fef285fd51f0"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.20-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.20-1_arm64.deb",
           "sha256": "b91432066bf17076e6b7c231c6e0ec22c55a1f991b0238011510ba049c645ee9"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.20.dmg",
+          "filename": "One_ROM_Studio_0.1.20.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.20.dmg",
           "sha256": "47e69e9dbf911d9aed03a9e515575e21e53a68359ea40eb536c2f305c9c4a093"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.20_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.20_x64-setup.exe",
           "sha256": "9c1cfffbb29e11553b4a76fbc79e73269b5084f6f853f9e8052931d68bc896e0"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.20-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.20-1_amd64.deb",
           "sha256": "9cedf7c98ba01fa68b0a17351571c6ac60e652e046df960a885ded59e5df9a78"
         }
       ]
@@ -434,26 +502,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.19_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.19_arm64-setup.exe",
           "sha256": "6a5f84b22c36a25ddf0affa6039555b4780f6852ea7973262e4476764ccacfb3"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.19-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.19-1_arm64.deb",
           "sha256": "c5c9cb5c71b1de7f7c1e84e4867e6800bf020ceeca87bc9b1b9b09af0d9aecd7"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.19.dmg",
+          "filename": "One_ROM_Studio_0.1.19.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.19.dmg",
           "sha256": "12802ebef91dab4d35a4d40f656ec71b29bd629fd346693abcb1532eccd25144"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.19_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.19_x64-setup.exe",
           "sha256": "f44fea945c60186045ee6b84569328f462f216978cc8829c606e00bd18478283"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.19-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.19-1_amd64.deb",
           "sha256": "ed7fc8d23c94bd6fae38c55f788325890e63a3e3f045dbd4fe669e9d61eb7f07"
         }
       ]
@@ -465,26 +538,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.18_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.18_arm64-setup.exe",
           "sha256": "496723477b930e9ac7cfc65eb0443e740ee998f592aa2fd039b6c71d5a7963f7"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.18-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.18-1_arm64.deb",
           "sha256": "3deccbd2b2f860b5ea8022458d91c32514fad661e8839cb04c740c82665d495a"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.18.dmg",
+          "filename": "One_ROM_Studio_0.1.18.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.18.dmg",
           "sha256": "f76b74933862aa9f2aec19692bc7112e79ffae55a702e234d523b2b393ba89a8"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.18_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.18_x64-setup.exe",
           "sha256": "a318530bc26aa5464fecd22619b2bf627b2756902498b58ac99e6d8f72e03394"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.18-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.18-1_amd64.deb",
           "sha256": "ad78f7876ad3e55dd29e7b9a7fecbaee50888e38b2e8d3cbd3f546df3ed3d667"
         }
       ]
@@ -496,26 +574,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.17_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.17_arm64-setup.exe",
           "sha256": "a0a5152d235ebbafc6d7b77ebf9b0ac085f8aa864a5f23bd89cee6349162d17d"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.17-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.17-1_arm64.deb",
           "sha256": "bec70bc582f0c5815a3e5a3074f8c1d8df1f2d0b3c6ef170698677582c3cfbc7"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.17.dmg",
+          "filename": "One_ROM_Studio_0.1.17.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.17.dmg",
           "sha256": "7c54ff4fd715d2dab73ccb928332d4c66999abfdd6a45ed43d8829949820f1fb"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.17_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.17_x64-setup.exe",
           "sha256": "87e37916b56f69a1bafe28a4d0695998291e3098ede2ee84bd9bd8b70799a9d7"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.17-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.17-1_amd64.deb",
           "sha256": "2cc1848aff3787f09d6b7323279539d2528912b5130695aff77ccd1db87e4598"
         }
       ]
@@ -527,26 +610,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.16_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.16_arm64-setup.exe",
           "sha256": "fe3355b4c2407393b345c3db15785ec59face9244a21945291a1be440a05562c"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.16-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.16-1_arm64.deb",
           "sha256": "300e9d14416912e44ac1addbb20d7c1676f32c2fc4a4e08c54ee215d73819002"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.16.dmg",
+          "filename": "One_ROM_Studio_0.1.16.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.16.dmg",
           "sha256": "c0d2bb4512593f1aa8f24f72c1617c2fd198487502ee54db557cf0c9bb06ca0f"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.16_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.16_x64-setup.exe",
           "sha256": "ca6e882b234153edae180e4d8eb903116ab779a36b439aa7524dba22ea6a9355"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.16-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.16-1_amd64.deb",
           "sha256": "d6f14984f3047007107d13b2e5405847d53cae7a19c8887c9d07e16f70b625f2"
         }
       ]
@@ -558,26 +646,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.15_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.15_arm64-setup.exe",
           "sha256": "cbada7375d209422cd66a02921e0f9b78884fa8373ee2ed0e29792fddd35aaf9"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.15-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.15-1_arm64.deb",
           "sha256": "d3edd9d88d42a91c64d11d94709ef521854529fc69e8df79f35b0220435aed4e"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.15.dmg",
+          "filename": "One_ROM_Studio_0.1.15.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.15.dmg",
           "sha256": "f3892c92c04a78f8778d5fdf69ec7b98195903ad6d3db4409f01b0e1c3f52afa"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.15_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.15_x64-setup.exe",
           "sha256": "59f58c47d078bc3b544b5b3f661b9e611948358d9af5e3f7a848c473c8abf760"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.15-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.15-1_amd64.deb",
           "sha256": "e94e164f143deaa380dbd411ce236f144dc18fa1dacc6d03140b3d8ff6b3f1a8"
         }
       ]
@@ -589,26 +682,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.14_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.14_arm64-setup.exe",
           "sha256": "3dd54ae1f26b5114c747b392d51723404e4801aff888ff5b22643132dd115d6d"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.14-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.14-1_arm64.deb",
           "sha256": "2ecdc2e579bf4400e5841de877855ad84928763eec69ede5692910c7c6a9051a"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.14.dmg",
+          "filename": "One_ROM_Studio_0.1.14.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.14.dmg",
           "sha256": "7f2d16e169437b0711e5830eaf6007d5a34b30965cc91ebc85e025e495900f6d"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.14_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.14_x64-setup.exe",
           "sha256": "0204b5cf0d099b0c2dda29343e02940099c8796918d4f46b9f479d7cb92d0b8b"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.14-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.14-1_amd64.deb",
           "sha256": "fc8bda710226855a9f8b58931697ab2d5c48a1e9e9aac3d03a97bb417ae594cb"
         }
       ]
@@ -620,26 +718,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.13_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.13_arm64-setup.exe",
           "sha256": "381cbbdfe6f67c5602d17b81aa9b53353740a2692a602b1024a5b7fa0377b1ae"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.13-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.13-1_arm64.deb",
           "sha256": "756145bbae63ea11509368ecc6728136d1f6ed9c1001e7325fcb5bb525c23a87"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.13.dmg",
+          "filename": "One_ROM_Studio_0.1.13.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.13.dmg",
           "sha256": "973d204d0086113706beb3f72672102f3356ebf03ed5bf9bb9d4aea4eef3aee9"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.13_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.13_x64-setup.exe",
           "sha256": "19591e0416be6522eb84a4b162ab2d606404d9b114020e0444be489b0e2c494d"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.13-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.13-1_amd64.deb",
           "sha256": "e2a0f9dec5624d62afc2b3f0b73515fb8048ff9c84812e8f2b686232e099b64b"
         }
       ]
@@ -651,26 +754,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.12_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.12_arm64-setup.exe",
           "sha256": "f2a5efe482758347197945e3b16df81170780e42c8c165edf909f74011268d7f"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.12-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.12-1_arm64.deb",
           "sha256": "5404d095083c07177d045fa2cf41fcfb6d89551fbd5ea758a4512ba0936a8d26"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.12.dmg",
+          "filename": "One_ROM_Studio_0.1.12.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.12.dmg",
           "sha256": "0891c97595d41d69edf21500c75b22e4dbdbf8d210401876d101d78730960216"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.12_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.12_x64-setup.exe",
           "sha256": "df00ec18ad97388fa3fb70fffe563430b06ed274ea5709bb91246e0b9b44465e"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.12-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.12-1_amd64.deb",
           "sha256": "c167ba406ffc440662ccb817b5e4da6bd5383bc4731b8e1bdd3c4f99da2365d1"
         }
       ]
@@ -682,26 +790,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.11_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.11_arm64-setup.exe",
           "sha256": "3ea61591674de93c16311fb9538ab1e37ee7c7a6fa6d401a2592848c35975783"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.11-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.11-1_arm64.deb",
           "sha256": "2970f085c3443b67d36d541b31ed6250a06e7d2ec200f857b3ecb00d6fbaf1bf"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.11.dmg",
+          "filename": "One_ROM_Studio_0.1.11.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.11.dmg",
           "sha256": "2b01b9ea535806390428a693ea8133296b9e22652acd090676d6ea785795164a"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.11_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.11_x64-setup.exe",
           "sha256": "4427317ca19049ade781519e230e6331d065844b33e0e334e8c3c0403efc8a45"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.11-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.11-1_amd64.deb",
           "sha256": "c63b49847c1a33a53fd1aa020db2b385bee60043ac8764febc1fcce5444d6ece"
         }
       ]
@@ -713,26 +826,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.10_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.10_arm64-setup.exe",
           "sha256": "d104288565b5aa3097a92ee59e3de7028656ec1fd23731dc4ac8585f83eafae3"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.10-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.10-1_arm64.deb",
           "sha256": "1eb29caf016398acb972b0d8b2c78d9767d5f9193f3263cc0843542db2856165"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.10.dmg",
+          "filename": "One_ROM_Studio_0.1.10.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.10.dmg",
           "sha256": "3d41950f37f339304069473cdfb9de4b5134dd43df81ca461beef2c1e1a72848"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.10_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.10_x64-setup.exe",
           "sha256": "faff4d56bd543cd60ae322a3a0abf33decaaa1df2183a02e11c45a5964e96602"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.10-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.10-1_amd64.deb",
           "sha256": "0f2e87a6a55e0f5fe059a3df83fe5ee69a600aff573b9bcf660eae17f1cdac09"
         }
       ]
@@ -744,26 +862,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.9_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.9_arm64-setup.exe",
           "sha256": "bee5ada8ddfa56418fa578dbc12793044552e0b55b2e3596faead51808618964"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.9-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.9-1_arm64.deb",
           "sha256": "faf4d02d9bfc87377da251e7572959c5bfcb33140e176c08418eb82a1d8cbe15"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.9.dmg",
+          "filename": "One_ROM_Studio_0.1.9.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.9.dmg",
           "sha256": "aaeac8d55b68e22075e064ec8449775c8b666123a9990ac7729013e2b10fd7c0"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.9_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.9_x64-setup.exe",
           "sha256": "a80d14a2925bd2289903ec7dd2ca986f53746c3da797f71393c577f3a73a0423"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.9-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.9-1_amd64.deb",
           "sha256": "def70440dd4f26c4b3f9e0c76703ac2fdf86b16ecc07b3e94147ed5b0bf9fe09"
         }
       ]
@@ -775,26 +898,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.8_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.8_arm64-setup.exe",
           "sha256": "3c9327225374e50a6fce175587a7454baec26dc218a437f58b47c2207bea2f66"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.8-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.8-1_arm64.deb",
           "sha256": "b4018842972fac91d924fb0a00bed2f84fee636ae528dc47c94b758481f83d3c"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.8.dmg",
+          "filename": "One_ROM_Studio_0.1.8.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.8.dmg",
           "sha256": "10caf3f8bc1a4204d1f837810a5014b71fce122a3a3447b4e7707a654510f3c9"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.8_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.8_x64-setup.exe",
           "sha256": "89a0f76def3b1669f0aa0a63de62c644caea3691287ec2c6df4623e8fc4b1890"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.8-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.8-1_amd64.deb",
           "sha256": "91c0c2235dc0b10ce8a6e18516ffb97895089ec963254e2b49da2e2a8d3381c0"
         }
       ]
@@ -806,26 +934,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.7_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.7_arm64-setup.exe",
           "sha256": "c96f53f045aa9fa7c2ddd62e15787ec5e932d7d2c05ef9e896f50cf348b59d16"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.7-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.7-1_arm64.deb",
           "sha256": "3a4c914f3cc1afe7bb933b222f5b686a8cd1b3bacdc54d84083200c92ae264cb"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.7.dmg",
+          "filename": "One_ROM_Studio_0.1.7.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.7.dmg",
           "sha256": "5872b775eaf6ece60533b912f703e0abb2ddc8ccdf98b4468b8449e61d856e11"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.7_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.7_x64-setup.exe",
           "sha256": "4b569b591bd2a263519d038420d8e624c191785618bf5d3747ebcf82e97d3ef7"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.7-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.7-1_amd64.deb",
           "sha256": "1e83fdc9235dbc2d9626ccdb840b51b4b31334695c30d22b63de59ab0ad74a8d"
         }
       ]
@@ -837,26 +970,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.6_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.6_arm64-setup.exe",
           "sha256": "34d1c7cd5ebba3bbfbc7614129f0807c8acfabb6677efb1f175a9791297e30fa"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.6-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.6-1_arm64.deb",
           "sha256": "53126d05ac82fd3415d34ba6c7ec07d1526c25a119f0a91c1eb540668b43aa5c"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.6.dmg",
+          "filename": "One_ROM_Studio_0.1.6.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.6.dmg",
           "sha256": "3248c9ce1b4e4c98de26f98e5daf6718dbf792cdb6d5a58449a2fe524bff527f"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.6_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.6_x64-setup.exe",
           "sha256": "2ae6ca20cf319c7096e9da35b5dce30a2734c13dcb97f9b5a60603433fae4357"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.6-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.6-1_amd64.deb",
           "sha256": "ebc63e9e8fe8df3bc4ad1012e2d661e27fffac7816dcc2beb70e320707eec14e"
         }
       ]
@@ -868,21 +1006,25 @@
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.5-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.5-1_arm64.deb",
           "sha256": "5f345104409741234a3234e1a1433327f5072c966aaf526a26813b83eb32e9f6"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.5.dmg",
+          "filename": "One_ROM_Studio_0.1.5.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.5.dmg",
           "sha256": "bfe85e4854718104c140b5f968b42d51b12b1279a39428148fb472bc415c0787"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.5_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.5_x64-setup.exe",
           "sha256": "a7b159ceac99c3da3e7b5a698075fb28b7a0a13647a8408010a60a1e65d5ee15"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.5-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.5-1_amd64.deb",
           "sha256": "60effc4e9458ebf09408d09be868ac5e038ab671ad75bd5a50dfc99a7dc587aa"
         }
       ]
@@ -894,21 +1036,25 @@
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.4-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.4-1_arm64.deb",
           "sha256": "da14a7796f8e424d6fe74d8252fbf3ac50547d220ba5f1fe1a458afa141aef79"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.4.dmg",
+          "filename": "One_ROM_Studio_0.1.4.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.4.dmg",
           "sha256": "1b3c7993797e5f82964c6618dcc3fe82d60b250a36808541f8ba0647003c9b07"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.4_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.4_x64-setup.exe",
           "sha256": "f43a5d4383f5b6abbd4aa0c91bdd74b3b906c426e074c4c44a29d768a0bed512"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.4-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.4-1_amd64.deb",
           "sha256": "333fa1afad0b9491014d428de1ca388839891f72f6242b1488cb2b92a6a9e90b"
         }
       ]
@@ -920,21 +1066,25 @@
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.3-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.3-1_arm64.deb",
           "sha256": "d328ad1afe57b74597309359c63661c4b439f2890876482d72a3a94003288a02"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.3.dmg",
+          "filename": "One_ROM_Studio_0.1.3.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.3.dmg",
           "sha256": "c7a08894c2dd61974000e8fc182bce219974da8fedff50a663e147d31a3e3f65"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.3_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.3_x64-setup.exe",
           "sha256": "d3573953173078dad386e10088d3604f1efc017bcb888146dbf502b75698a37b"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.3-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.3-1_amd64.deb",
           "sha256": "3fa40d5c41b7cfeeedeba9081d52d05dc60c5ac49c3c3b02c43321c11c976337"
         }
       ]
@@ -946,21 +1096,25 @@
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.2-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.2-1_arm64.deb",
           "sha256": "e13b8f0e26cb040e03291393647231ba863b9c6bbb6fce8c626a75b645298ff0"
         },
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.2.dmg",
+          "filename": "One_ROM_Studio_0.1.2.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.2.dmg",
           "sha256": "c75fcf1b8c298410df32bcdd002a834d953c69be0fbcb8123434bf7d661d667c"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.2_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.2_x64-setup.exe",
           "sha256": "0260f46624ae1788d30570feb658305898882e743dac181f82f7cd20b7daec04"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.2-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.2-1_amd64.deb",
           "sha256": "544c0befaef92b1e9154d9bce07ec5d678f95085be13e4768de8cf4e1f4f4fd3"
         }
       ]
@@ -971,22 +1125,26 @@
       "platforms": [
         {
           "target": "universal-apple-darwin",
-          "filename": "One ROM Studio_0.1.1.dmg",
+          "filename": "One_ROM_Studio_0.1.1.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.1.dmg",
           "sha256": "f77cba5fadb8c29d3845bf559ec60f228f9c9fcd61afb09a333abc0ba57b6100"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.1_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.1_x64-setup.exe",
           "sha256": "785ea0302b6d2322782e0f61655e1a4a9b367d0f397892a4eaac38f2267a15ca"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.1_amd64.deb",
           "sha256": "bb3e734bfa8ff55cefec83762fff9fb82c9c084480b669750f046a4f833d0866"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.1_arm64.deb",
           "sha256": "02777a7d7f76fd681f88f76805b9adf4ad0dd88a29fdc67071fdeb4a5e70359a"
         }
       ]
@@ -997,27 +1155,32 @@
       "platforms": [
         {
           "target": "aarch64-apple-darwin",
-          "filename": "One ROM Studio_0.1.0_aarch64.dmg",
+          "filename": "One_ROM_Studio_0.1.0_aarch64.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.0_aarch64.dmg",
           "sha256": "18c7c0f50f6c4d6bb09b39ab6446d00a19d0da2498feeb2c53c8f2189344fc0e"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.0_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.0_arm64.deb",
           "sha256": "fd21458c7c96f1c8c46dd0e978d6c1e60d113d63910121083d5c0c77e921a620"
         },
         {
           "target": "x86_64-apple-darwin",
-          "filename": "One ROM Studio_0.1.0_x64.dmg",
+          "filename": "One_ROM_Studio_0.1.0_x64.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/One_ROM_Studio_0.1.0_x64.dmg",
           "sha256": "cff0863a8975eb6e19a3ae588b9a4a78f52d4d91e75c7d0b2d26b0fa001c434c"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-studio_0.1.0_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.0_x64-setup.exe",
           "sha256": "2d52ac2d481875403d884161db4c1234b7830dd7e6c5ca7368db1dc00eae113e"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-studio_0.1.0_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-archive/onerom-studio_0.1.0_amd64.deb",
           "sha256": "3f269e39460b595609ea87645aee05c9309469e5df9610120a1e9907053faaa0"
         }
       ]

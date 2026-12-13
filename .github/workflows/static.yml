@@ -33,6 +33,37 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      # CLI v0.4.0 to v0.7.1 download only from
+      # images.onerom.org/cli/<path>/<filename>, and the repository doesn't
+      # contain the CLI files.  So the files of the release `latest` points to
+      # are downloaded from their url into the site.
+      - name: Add the latest CLI release's files
+        run: |
+          python3 - <<'EOF'
+          import hashlib, json, sys, urllib.request
+          from pathlib import Path
+
+          manifest = json.loads(Path("cli/releases.json").read_text())
+          latest = set(manifest["latest"].values())
+          for release in manifest["releases"]:
+              if release["version"] not in latest:
+                  continue
+              for p in release["platforms"]:
+                  dest = Path("cli") / release["path"] / p["filename"]
+                  if dest.exists():
+                      data = dest.read_bytes()
+                  elif "url" in p:
+                      print(f"Downloading {p['url']}")
+                      with urllib.request.urlopen(p["url"], timeout=120) as r:
+                          data = r.read()
+                  else:
+                      sys.exit(f"{dest} isn't in the repository and has no url")
+                  if hashlib.sha256(data).hexdigest() != p["sha256"].lower():
+                      sys.exit(f"{dest}: SHA-256 differs from cli/releases.json")
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(data)
+                  print(f"{dest}: {len(data)} bytes")
+          EOF
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -16,31 +16,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.7.2-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.2/onerom-cli-win-0.7.2-arm64.zip",
           "sha256": "8ecb91b049769c91c1913d26eb4f5b8f4e9e217d1088234e055baa58df01d3d9"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.7.2-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.2/onerom-cli_0.7.2-1_arm64.deb",
           "sha256": "467fd428867d03fe6d2dbe80ae5c408999275124137e8fcc5d3b3f666a2a84d2"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-cli_0.7.2-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.2/onerom-cli_0.7.2-1_armhf.deb",
           "sha256": "0cf39a6d441c4d39ca74075f4aefa38221d18043b04fc5cb6cc0042ea649e1ba"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.7.2.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.2/onerom-cli-mac-0.7.2.zip",
           "sha256": "9a7eb9b89c108976b588890eee9be1422c96f8691203fec05c898fc566842b9c"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.7.2-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.2/onerom-cli-win-0.7.2-x86_64.zip",
           "sha256": "690c28926d4c3754143972ef5c148b0d05c8e1cd60fdd196a30ce3be79b5f506"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.7.2-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.2/onerom-cli_0.7.2-1_amd64.deb",
           "sha256": "20bc4b6416982f62f899abffea50eebf40d28ae88446a58f4c07a3e1e3c358a7"
         }
       ]
@@ -52,31 +58,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.7.1-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.7.1-arm64.zip",
           "sha256": "98918b4e525790f9899f4d694d9a67acc69b722a33f64d3b5a9f61082dc75401"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.7.1-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.7.1-1_arm64.deb",
           "sha256": "239a41fb4d775ebbf6128be669dbcbe590a6e4cbcaa9e0715c8f1787ef260280"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-cli_0.7.1-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.7.1-1_armhf.deb",
           "sha256": "1aa5f6efbde4a8a9f6694b2322841d170177780330d0a0a4e4186badae4cd2f5"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.7.1.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.7.1.zip",
           "sha256": "a99c48f8697e1b9216260a817a2e42e175b107899c583f49877f283adb8cca50"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.7.1-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.7.1-x86_64.zip",
           "sha256": "10ad697c2ac0195ce6554ee0528f65e39812413586b23bebbd0ec8d825bd9829"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.7.1-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.7.1-1_amd64.deb",
           "sha256": "94b52818d8e0987e59ea152b7bec3a3c16c6a7cfd7a0f005288437b3f912d997"
         }
       ]
@@ -88,31 +100,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.7.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.7.0-arm64.zip",
           "sha256": "d4fdfa626eeb3c253aa2443b5bc48eb51987e5ce0a4cbdd4cb722e9ee84d037f"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.7.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.7.0-1_arm64.deb",
           "sha256": "9f0c01ec710f2759b4b4dc1a80821eb7d64956e490aa93884e62f3f44a21a689"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-cli_0.7.0-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.7.0-1_armhf.deb",
           "sha256": "df1ac2ff2555df175f4981a1a4dfb5a29f11f9e1b3ce4e8789b118cb16ab5abd"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.7.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.7.0.zip",
           "sha256": "5c9414bac7ccbfe5f6a51d9742e8076a805ff70c9e7a3fcdbe8e2f79df722660"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.7.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.7.0-x86_64.zip",
           "sha256": "bbd9211b09ba089e8200721704bd0bcae136f0e8c2b00702fbbda833d722781e"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.7.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.7.0-1_amd64.deb",
           "sha256": "cfd12268e28f807805ec130d152fb493975287a050a21267becde6d99097062a"
         }
       ]
@@ -124,31 +142,37 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.6.1-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.6.1-arm64.zip",
           "sha256": "61850a12a7a12fbc46eb105bb49cc246d96bd6798e8a55bc7b2575d140cd4c05"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.6.1-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.6.1-1_arm64.deb",
           "sha256": "7f241576454321468d4eeb3d49ea4b1b090982f6834b1b5c650e7f26f2f15449"
         },
         {
           "target": "arm-unknown-linux-gnueabihf",
           "filename": "onerom-cli_0.6.1-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.6.1-1_armhf.deb",
           "sha256": "4402012eac48156ea4aa37a4b9842314ddefe002fd79b919cb1c937274651d17"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.6.1.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.6.1.zip",
           "sha256": "b10aa5900b0a0324069343f0a83ced224670bc73845b316d6aaba2bdd6fe2f04"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.6.1-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.6.1-x86_64.zip",
           "sha256": "c9cf7b92ce8fec5a6b8596c12b76d15fe87616ee3b0e465c0993b23d276565db"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.6.1-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.6.1-1_amd64.deb",
           "sha256": "71ceab675d0a551d28b3782dd2b2c65af79831d8f4f581775cd5ffa3b5db7b5d"
         }
       ]
@@ -160,26 +184,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.6.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.6.0-arm64.zip",
           "sha256": "c856771a96675965ac2aaf67282d086c48d6de6c8a54c7a35ee24816eb1f536a"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.6.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.6.0-1_arm64.deb",
           "sha256": "f2d500a1c8b1c94a928fffd70541c34b3a1527a2a307c5928270a30ac87f0f05"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.6.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.6.0.zip",
           "sha256": "d2aae2f0b671e8cdc68ea12bc4421f2a243623ed81dbc0a339d77c4d35dfb59a"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.6.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.6.0-x86_64.zip",
           "sha256": "03a6dc0fa5c8307f80542a9975eb4b864e54f7ded1472077e64bff01f6154b5a"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.6.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.6.0-1_amd64.deb",
           "sha256": "f1b9830c5643cba1a399afcb6367d3368a54c45d03edcdc16b87bb15434d28b1"
         }
       ]
@@ -191,26 +220,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.5.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.5.0-arm64.zip",
           "sha256": "8f053bf0f1fb4c769ea9b4a6d8ed5a39ac55daf8b97423cdacb10c2949938618"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.5.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.5.0-1_arm64.deb",
           "sha256": "9c4ceacdf68f87eb362fab730de23e4c826b270dc40f0f410b5c81e1a4e2b1de"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.5.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.5.0.zip",
           "sha256": "09ecbb218cf90c65349082216a0dbce882507eaf078ccf7335179c9fa849c27d"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.5.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.5.0-x86_64.zip",
           "sha256": "7b5658c4c80c98d92c8d189d866c56a6584ce69a333399db02a38893401af10b"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.5.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.5.0-1_amd64.deb",
           "sha256": "b1bd1f0e86020dd582c57f8eef53ba561aa44a58e7cf25ef1cbcba0d61101518"
         }
       ]
@@ -222,26 +256,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.4.1-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.4.1-arm64.zip",
           "sha256": "6b0f53251a8722cc1545fa518772e95f19cbe0ec7e75d506f688f4bbf674b723"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.4.1-2_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.4.1-2_arm64.deb",
           "sha256": "cf4a83f4d0695f04355a67ecb08ef28921a8ac9e50b77e9c903766c502d9f865"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.4.1.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.4.1.zip",
           "sha256": "a506dcb0b9e3c513e56dcd3cfc9b6582c288f09ffb149afab09ad98001328b54"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.4.1-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.4.1-x86_64.zip",
           "sha256": "e2da3c2ea71c15376849df6bd72b3a4fb3ee1e971f98bd42fdffddb10bb82477"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.4.1-2_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.4.1-2_amd64.deb",
           "sha256": "9d949e056ac14af314b262fa513e167bb1f8aff7b643dd415f5053f7d9c7d8cf"
         }
       ]
@@ -253,26 +292,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.4.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.4.0-arm64.zip",
           "sha256": "ff35510a7a0f91f910c24d9b0bfa272ea7812bbf6e003656c6e66a2b361c084d"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.4.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.4.0-1_arm64.deb",
           "sha256": "aedeb5a7737543ee2c7c48b5948cc10100ab0d66680841f507dd7e08771f1b81"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.4.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.4.0.zip",
           "sha256": "f7c1250bfb5b8ba2c36219e624ca45df32e868c4dc65f04c135f0ba157e1bc35"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.4.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.4.0-x86_64.zip",
           "sha256": "e1786257736f28ed56d58364a152cfc0b8d8e3cfb181714710d65baff9fa6c65"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.4.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.4.0-1_amd64.deb",
           "sha256": "229814c2d50bffbf1bff3450bb1b2b0dbb4779caa0ece91a422ffce48692d7df"
         }
       ]
@@ -284,26 +328,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.3.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.3.0-arm64.zip",
           "sha256": "04c8e1ca9b0cf62b50521a1088e8cfaeba32792de400ef1dd77844be5870839e"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.3.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.3.0-1_arm64.deb",
           "sha256": "16a45d4fd927646affadbfaf300d28cdcb45cefc8a75ba87a849478c702d2fca"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.3.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.3.0.zip",
           "sha256": "8e8f3c92bd272938716562cdbb0127c2576106f629d7675053983fdfb8af8efc"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.3.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.3.0-x86_64.zip",
           "sha256": "b32b341f8421951952b03de090c65da3e33b74ec7b3c9bc5d6a47b0a022606e5"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.3.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.3.0-1_amd64.deb",
           "sha256": "d84fb3595514b90a3be7e7e7d9c4357423559c81a2db8e13bd6de5eccc66c318"
         }
       ]
@@ -315,26 +364,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.2.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.2.0-arm64.zip",
           "sha256": "4dee48610c94504799c41ed0f98ab1962e7b1318491e11a7527c87dcdb2201ca"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.2.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.2.0-1_arm64.deb",
           "sha256": "131b9265ec7d7056038df96609580d853b6c489bb6190652ebc7e099a1d31782"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.2.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.2.0.zip",
           "sha256": "8cb215cbb478931726c0a3800731721a755c468c331f16862c5b023b1cba35f2"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.2.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.2.0-x86_64.zip",
           "sha256": "b5f51722e434a4a890abff7d3a575d4731cd37895ef12cc3d127969b74243522"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.2.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.2.0-1_amd64.deb",
           "sha256": "e7da30dc224237b5893e871a534fba5d1f4ca095537ae4c2f5ec644737644aa8"
         }
       ]
@@ -346,26 +400,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.11-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.11-arm64.zip",
           "sha256": "ce576382b14fea788de559a3a53c32bc4abf38fea5b0de873e48d0e84f51c862"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.11-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.11-1_arm64.deb",
           "sha256": "4e82a724ac74160f723a681f85ee296b7b8654bb2cee1518b248cb115029ae75"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.11.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.11.zip",
           "sha256": "45d6b842fa6809ba28968b9ce919200bc5be590d7763831f65ddd7f6e80f0d13"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.11-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.11-x86_64.zip",
           "sha256": "f3ca63ff8a089714786340437b56cb26c68d93e277d043d7438bb017a4cf50da"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.11-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.11-1_amd64.deb",
           "sha256": "62f872564cec3a9985a66015e8a389752622baa40fe413fe4000a999abeacd78"
         }
       ]
@@ -377,26 +436,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.10-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.10-arm64.zip",
           "sha256": "4ceb2056d295f1f8c6490a8b2c8a5698e8927c8560106c667e0f644becbfe6f8"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.10-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.10-1_arm64.deb",
           "sha256": "fb098c05a447a13a386c4d0fa5ef43e8ca3e7c62bc8085d943da89a79057a9df"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.10.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.10.zip",
           "sha256": "09d9b3cbd9b359f9378d16ae658619003c04d9a82b9ebddf056506919333a254"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.10-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.10-x86_64.zip",
           "sha256": "f6962fb92634c0de67402d4cc58ff4a0569eb6322c2bb68f0e05fd013eea43af"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.10-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.10-1_amd64.deb",
           "sha256": "dd3eca6bf2c155ed3eed24228f42befecd74ee7f3ae373fb321ff33dc8707d77"
         }
       ]
@@ -408,26 +472,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.9-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.9-arm64.zip",
           "sha256": "ab1a4934a4e009e138e0cc64cbf9815b6085fb5c75539fe9b86fb7ba29055b80"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.9-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.9-1_arm64.deb",
           "sha256": "45893175dc9f745b91d3aee843c6e0d09504dff414cdba003b99a77a1d82b5ae"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.9.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.9.zip",
           "sha256": "73593db7986cbd9eec0322869b0a945f6ecc9b6e90e612a824e64d4558ff7ef3"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.9-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.9-x86_64.zip",
           "sha256": "8e0a8ed5a485c3387366149b9c5aa7230daaf6f2eb916ad86b9130d929ec9201"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.9-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.9-1_amd64.deb",
           "sha256": "7cca736e5ff07f058fc4e608ba539a0fd5bb26c6ae78700f0d7052c39d995211"
         }
       ]
@@ -439,26 +508,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.8-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.8-arm64.zip",
           "sha256": "7853e92285b83cdb76736d0df107b8423242f8c9d598c1c4b5e5ce30caf1b223"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.8-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.8-1_arm64.deb",
           "sha256": "4400e77efb51a38ed15f1ce4cd29040824cdb364615fe66d22790953e0267b76"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.8.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.8.zip",
           "sha256": "1242c1ba6da9852530e337896da95e5819c745d85781faf0083059faacaed579"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.8-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.8-x86_64.zip",
           "sha256": "f9885aa7883f40d3dbe867bf22ea328370149eb3919441d627fca10bdc412d3a"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.8-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.8-1_amd64.deb",
           "sha256": "9787a6c330be5dc69af05ec0309254b8eebcbfd623401391e001afecfcd3bb97"
         }
       ]
@@ -470,26 +544,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.7-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.7-arm64.zip",
           "sha256": "bb8087d4313b9ae0936e4f6686e24fd0ad65f43ef01a87f64f09730f8f9b8340"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.7-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.7-1_arm64.deb",
           "sha256": "3995f05e9d028ebf9b8d70ed85082d5d72c19b279d36dde49e6caabd3a6de4cb"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.7.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.7.zip",
           "sha256": "d56c94ae671c3f392f7f107167ae6f3de3b074b19542b78a2359c6902083b9e4"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.7-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.7-x86_64.zip",
           "sha256": "f349935d5a49cfee199ec96ac61e0432dcb2798a5c107bb012e4d4a4c57999ee"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.7-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.7-1_amd64.deb",
           "sha256": "6fdeb670bc049f6ca143dfc442db3f84fab56170564164c6dd24d9a44e1f96c1"
         }
       ]
@@ -501,26 +580,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.6-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.6-arm64.zip",
           "sha256": "873f336dea032d45ba243c5e0294f0dc7737e4effd4e99e8e1c500d4feb046ca"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.6-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.6-1_arm64.deb",
           "sha256": "e1b0c7689b93143e428e2171deabcde07e94ef8e40ac7b875a5ef98048bf059e"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.6.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.6.zip",
           "sha256": "1e7e3db3a62d168d57babd5dc6edeab184b681e7f825745004f8e3e6625182ed"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.6-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.6-x86_64.zip",
           "sha256": "5ac42d228051dc18f7bb07f1589b21c6f12c453e646e60650e6bbe89cfa5192f"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.6-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.6-1_amd64.deb",
           "sha256": "435e7d3cb1f802c8735156ead504b01deeb526adf34de564b9f97c7969a15dae"
         }
       ]
@@ -532,26 +616,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.5-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.5-arm64.zip",
           "sha256": "4c6215b2b60d09707602d2e7c40dd1b2b4960dc8921dcb4f952516c4bc421b98"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.5-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.5-1_arm64.deb",
           "sha256": "101c47d882e02e08e2853c8249812f4221c3ba1669278cc254bbaa383efcb373"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.5.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.5.zip",
           "sha256": "90a77b91bd3e54379188049b2403fa253a8225106a371963d594d03bf12cf7d4"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.5-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.5-x86_64.zip",
           "sha256": "5fae055cc957e79f5a12c583ffef81e3d26166114ab869f6abcf3fd94aa54b67"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.5-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.5-1_amd64.deb",
           "sha256": "8811a9bc5aa10d825cb482842b75bd5180419f44a085632e01bc9a0a389c1613"
         }
       ]
@@ -563,26 +652,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.4-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.4-arm64.zip",
           "sha256": "74d043903f247759b1de588753dc870dbee5f25fc16b767bc2ef10c4474ee1bc"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.4-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.4-1_arm64.deb",
           "sha256": "d79b09c6ac7a8af5e313ccecca3503016455df9134ca11773c7533e36aec59e3"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.4.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.4.zip",
           "sha256": "2da5a7a4a09482698c085ac3d3095ef9edad261eb81aa256d239231de0e75dfc"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.4-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.4-x86_64.zip",
           "sha256": "5ece240161bf9df89fa2905bd276f52854db9eba3e95a927a0cee0a079668310"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.4-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.4-1_amd64.deb",
           "sha256": "1d6ed287e3d7f1f2fd13c87db17d19b87b0297b5dd505bc1562f1226347382f2"
         }
       ]
@@ -594,26 +688,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.3-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.3-arm64.zip",
           "sha256": "3b1f65cfd24378e6f5d626ecad96ba6f2b663098d8a62a90cc30753544c9f399"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.3-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.3-1_arm64.deb",
           "sha256": "d7f6d2276a8db75b17d9ffe4f074da07fdea73d309bac56a44a1a15b997178dd"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.3.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.3.zip",
           "sha256": "af136d396ce0dd2ad78bceb1ea6dd6bf44e38800f052d0b76d3bc07113135333"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.3-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.3-x86_64.zip",
           "sha256": "6ead51df3d2c859126443338aa280b9c009cfe47b5449264282f3780eb84ef31"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.3-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.3-1_amd64.deb",
           "sha256": "ff4bf3709d335780f603d618057bf200e01530cfe5ac24a41dbcdecea4180617"
         }
       ]
@@ -625,26 +724,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.2-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.2-arm64.zip",
           "sha256": "aecb2c6b6f474a4db9919a347aaadf185b6d455ca12ed78164deb949a5ab2e09"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.2-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.2-1_arm64.deb",
           "sha256": "d04a9755ab1d57306a2fa7efb4d992879678fc0dc333f466ebd5c21851319e87"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.2.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.2.zip",
           "sha256": "7c09da279b8e572377e0250d341cee25d6086ecdea148999a2f9f57e32ea57fc"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.2-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.2-x86_64.zip",
           "sha256": "4c2b3bf0ca6f51b08ff864af7542da59601a177e55a223de8a1e4cbd8cfff5c4"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.2-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.2-1_amd64.deb",
           "sha256": "a7bf256efb045b18518943e53dd8fede9e7b43b1e41efda34171a5ecf582f200"
         }
       ]
@@ -656,26 +760,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.1-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.1-arm64.zip",
           "sha256": "b9de9c146c858d2ac1e648a2531aa1a3e1278ad789f9cba6b3416d001097be85"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.1-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.1-1_arm64.deb",
           "sha256": "481187367bd56cacd328d8530e56e8e4a7ab2355c350d3b52bec1e3547ef63c6"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.1.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.1.zip",
           "sha256": "aff066673d56a4727ec66b780cff43d8f0a61ee7dc07af268acabbece5b7d9cc"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.1-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.1-x86_64.zip",
           "sha256": "68cd517aa543a84e3505d6d8b7d0899673659e017032587fc0c5abe9b63b0dc0"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.1-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.1-1_amd64.deb",
           "sha256": "c3a7c63904faebc06be6664598876cdeb327b2cc67ccdc4379e174203d867a6a"
         }
       ]
@@ -687,26 +796,31 @@
         {
           "target": "aarch64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.0-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.0-arm64.zip",
           "sha256": "e8ff890c7f43afaf254335476124da78b790840579b9194b7a4f15817c2ac24a"
         },
         {
           "target": "aarch64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.0-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.0-1_arm64.deb",
           "sha256": "5de2c3746b617b589b0e9d5dbb9f25f4d960322bcb7c95f1f44452105a434db0"
         },
         {
           "target": "universal-apple-darwin",
           "filename": "onerom-cli-mac-0.1.0.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-mac-0.1.0.zip",
           "sha256": "d3b4f4d420f8ba0b85422680ab9a071dd13eda933890abf88926ff6894499c2f"
         },
         {
           "target": "x86_64-pc-windows-msvc",
           "filename": "onerom-cli-win-0.1.0-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli-win-0.1.0-x86_64.zip",
           "sha256": "8e59967ee1409726c872422b1cb76381945bb2b1aae78a6bae260fbf25295360"
         },
         {
           "target": "x86_64-unknown-linux-gnu",
           "filename": "onerom-cli_0.1.0-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-archive/onerom-cli_0.1.0-1_amd64.deb",
           "sha256": "6c68deb60f94416451316a8cda7c3c94eb66f90850ba9874c717cae76b346fa0"
         }
       ]

@@ -7,7 +7,7 @@
   "sources": [
     "docs/CLI-MANUAL.md"
   ],
-  "latest": "0.7.0",
+  "latest": "0.7.1",
   "releases": [
     {
       "version": "0.3.0",
@@ -118,6 +118,22 @@
           "paper": "letter",
           "filename": "onerom-cli-manual-0.7.0-letter.pdf",
           "sha256": "d1177ae8d400b9d5f98b9b8f1c43d32700c8be062f8587f29db10e386da1345a"
+        }
+      ]
+    },
+    {
+      "version": "0.7.1",
+      "path": "v0.7.1",
+      "files": [
+        {
+          "paper": "a4",
+          "filename": "onerom-cli-manual-0.7.1-a4.pdf",
+          "sha256": "628aa1b546665896ac5a77f2a00ad6aa62944f4f4127af39b578aa43d6c9338c"
+        },
+        {
+          "paper": "letter",
+          "filename": "onerom-cli-manual-0.7.1-letter.pdf",
+          "sha256": "13c69320515c0881fb41a30a5202e6efed8b22f111eb441c372db5419ba03c77"
         }
       ]
     }

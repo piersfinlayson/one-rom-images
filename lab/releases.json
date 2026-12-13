@@ -29,96 +29,115 @@
         {
           "name": "no-board",
           "filename": "onerom-lab-no-board-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-no-board-0.4.2.bin",
           "sha256": "63ffe0a7c0a246553979961f0b8ef91b7739e0986fdfe4893df7d45afc32df03"
         },
         {
           "name": "fire-24-a",
           "filename": "onerom-lab-fire-24-a-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-a-0.4.2.bin",
           "sha256": "1ac7fe0a76309fc0dbeef5f58e6c1c00d4176ddc5e980f4533a261ba5a935780"
         },
         {
           "name": "fire-24-c",
           "filename": "onerom-lab-fire-24-c-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-c-0.4.2.bin",
           "sha256": "c446125cf8ddecda06919c8bb375f894ce86005556f4627ff95011498fb69c9d"
         },
         {
           "name": "fire-24-d",
           "filename": "onerom-lab-fire-24-d-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-d-0.4.2.bin",
           "sha256": "cf3d0abc9eda2a924a6b5f776c06042f2a603714629eed47e8be5ec1ffd293be"
         },
         {
           "name": "fire-24-e",
           "filename": "onerom-lab-fire-24-e-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-e-0.4.2.bin",
           "sha256": "07af0b0055de75fd14c3e029a7334fae640c93c08901875cfc14adb7007bdcb4"
         },
         {
           "name": "fire-24-eadb01",
           "filename": "onerom-lab-fire-24-eadb01-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-eadb01-0.4.2.bin",
           "sha256": "466c16e75fcb5d0758efa6c5b46d3afcaaff45b593cb273bda217a5ee2da3a59"
         },
         {
           "name": "fire-24-f",
           "filename": "onerom-lab-fire-24-f-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-f-0.4.2.bin",
           "sha256": "5214db1db1a69769f434f76d3dba26fdcce10f8716a43e280fe588561d9cefea"
         },
         {
           "name": "fire-24-g",
           "filename": "onerom-lab-fire-24-g-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-g-0.4.2.bin",
           "sha256": "91ff10afa47767bbcd9f5254b4107dac016e53a351a0845e38c48cb42d8701fd"
         },
         {
           "name": "fire-24-usb-b",
           "filename": "onerom-lab-fire-24-usb-b-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-24-usb-b-0.4.2.bin",
           "sha256": "c07edb3f95e9c71ce74c28600135d89921ba0a0a4742853f10b8a8eebb0725b4"
         },
         {
           "name": "fire-28-a",
           "filename": "onerom-lab-fire-28-a-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-28-a-0.4.2.bin",
           "sha256": "020f28b7754a4746bf6246e526e25f82f5fb86e606515e40ad6c1084e75ec1dd"
         },
         {
           "name": "fire-28-b",
           "filename": "onerom-lab-fire-28-b-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-28-b-0.4.2.bin",
           "sha256": "e3a963b0b63244261c8d64c9222870a8f31c5865b48e0f0f8a69155aac88e918"
         },
         {
           "name": "fire-28-c",
           "filename": "onerom-lab-fire-28-c-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-28-c-0.4.2.bin",
           "sha256": "9d74c2cdfde7ee609dd12cf0d61c01d02d8a14dee47933fdb3daeb651ebc4973"
         },
         {
           "name": "fire-28-d",
           "filename": "onerom-lab-fire-28-d-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-28-d-0.4.2.bin",
           "sha256": "438176682f25a26ca3d94c6c4d97f27a9c03dd6051eb4abe02e8113625baf57d"
         },
         {
           "name": "fire-32-a",
           "filename": "onerom-lab-fire-32-a-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-32-a-0.4.2.bin",
           "sha256": "18c344b80a60dc41d911ef309e28e33e92e6470e61c9061d9cf70ff60c86e7d6"
         },
         {
           "name": "fire-32-b",
           "filename": "onerom-lab-fire-32-b-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-32-b-0.4.2.bin",
           "sha256": "3fae58845744207d057cd912c17351cfe54b496a2f7ff15aca91f4d91ada3d9f"
         },
         {
           "name": "fire-32-c",
           "filename": "onerom-lab-fire-32-c-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-32-c-0.4.2.bin",
           "sha256": "8d1dca3c6db5c82d94060d4d6ce6981e6ed0c4cd410ea42a20a67844ca92e80d"
         },
         {
           "name": "fire-40-a",
           "filename": "onerom-lab-fire-40-a-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-40-a-0.4.2.bin",
           "sha256": "ad7211df532de178070aed37eb4976f7e4515ae2ed7d6999ec204f80770c7e9b"
         },
         {
           "name": "fire-40-b",
           "filename": "onerom-lab-fire-40-b-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-40-b-0.4.2.bin",
           "sha256": "d5ec880f8649b6a480d4b070629dc409a0324dcc86053ad9ce6d31dc5dcc6681"
         },
         {
           "name": "fire-40-c",
           "filename": "onerom-lab-fire-40-c-0.4.2.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.2/onerom-lab-fire-40-c-0.4.2.bin",
           "sha256": "626e5c2d2c0f52cb8fc14cced79ec457424e3c85de2c8ac140dd727d31137114"
         }
       ]
@@ -130,96 +149,115 @@
         {
           "name": "no-board",
           "filename": "onerom-lab-no-board-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-no-board-0.4.1.bin",
           "sha256": "614bed6feebc609b136472ff11cd5f12d6b7053f8901a867b456b4b891aa1d52"
         },
         {
           "name": "fire-24-a",
           "filename": "onerom-lab-fire-24-a-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-a-0.4.1.bin",
           "sha256": "b510f8117e5e038022f31eca794997d4ecbbef37cbf7ae8a95bee88dd7fdee9d"
         },
         {
           "name": "fire-24-c",
           "filename": "onerom-lab-fire-24-c-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-c-0.4.1.bin",
           "sha256": "4bb8d21e3457ff1a4c807bf524b51f10715e56b42f5c9441982d8668c2775023"
         },
         {
           "name": "fire-24-d",
           "filename": "onerom-lab-fire-24-d-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-d-0.4.1.bin",
           "sha256": "e035c8467b3e45b4d3cb1d25c624b89caaca3a79666e77771b98b09398699f64"
         },
         {
           "name": "fire-24-e",
           "filename": "onerom-lab-fire-24-e-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-e-0.4.1.bin",
           "sha256": "99e59e80bbe77cf556911fbae7cdef6c0cf49582f2301967a16779a6e6874969"
         },
         {
           "name": "fire-24-eadb01",
           "filename": "onerom-lab-fire-24-eadb01-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-eadb01-0.4.1.bin",
           "sha256": "2e9d3ad0ec23d1a954d72da0e0840f64269d02de9aa65b7719a8702f7160bffa"
         },
         {
           "name": "fire-24-f",
           "filename": "onerom-lab-fire-24-f-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-f-0.4.1.bin",
           "sha256": "2024d0f909f27902c9ab65b9ae6060f6ec1c055b75bb92eec750ce324309ba75"
         },
         {
           "name": "fire-24-g",
           "filename": "onerom-lab-fire-24-g-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-g-0.4.1.bin",
           "sha256": "6dd7d1f3eaa27f646f8ede3193d71382007e7b5509142ec2ede09aa839cfc46e"
         },
         {
           "name": "fire-24-usb-b",
           "filename": "onerom-lab-fire-24-usb-b-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-24-usb-b-0.4.1.bin",
           "sha256": "2e6dd5e22f22b72b32ecd3bb57aae7afadf85c4fdea262c75617e876918c3e53"
         },
         {
           "name": "fire-28-a",
           "filename": "onerom-lab-fire-28-a-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-28-a-0.4.1.bin",
           "sha256": "4156633e756c77d7cffbe005e254b0f9c9f06bc5024523ecac158fa597fe1d87"
         },
         {
           "name": "fire-28-b",
           "filename": "onerom-lab-fire-28-b-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-28-b-0.4.1.bin",
           "sha256": "99907989d6df64630c233063756e0bac6eb4b694e2ef70d32f1e363b0892a62c"
         },
         {
           "name": "fire-28-c",
           "filename": "onerom-lab-fire-28-c-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-28-c-0.4.1.bin",
           "sha256": "4f89d962d73ef85a09a520481fe9e7be99c5afa63db7f0fec1d66e9e7d7cc901"
         },
         {
           "name": "fire-28-d",
           "filename": "onerom-lab-fire-28-d-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-28-d-0.4.1.bin",
           "sha256": "93c3028909fc58e3812633affc585fca18c233535dde4790516a3b8f71946cb1"
         },
         {
           "name": "fire-32-a",
           "filename": "onerom-lab-fire-32-a-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-32-a-0.4.1.bin",
           "sha256": "e95ac701fe1366766ed2d028b3ea0afe43a10e5f967e30c61fb58777adfb3641"
         },
         {
           "name": "fire-32-b",
           "filename": "onerom-lab-fire-32-b-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-32-b-0.4.1.bin",
           "sha256": "9e9bba28f77e0edd7e4d3e403c0b0fef3a71560efd051519e93ab6f696022847"
         },
         {
           "name": "fire-32-c",
           "filename": "onerom-lab-fire-32-c-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-32-c-0.4.1.bin",
           "sha256": "36a8af45c210157f2cf498c2093e3bae0143bc96304333b783b7e68075b07951"
         },
         {
           "name": "fire-40-a",
           "filename": "onerom-lab-fire-40-a-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-40-a-0.4.1.bin",
           "sha256": "61615c005c29911961e0e812aac6e0aa2e85ec7d22496d81ae07390a84d4c178"
         },
         {
           "name": "fire-40-b",
           "filename": "onerom-lab-fire-40-b-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-40-b-0.4.1.bin",
           "sha256": "02857089b1a62da006f142f7d10e0283023bc69e763d2111aafcacd0578be546"
         },
         {
           "name": "fire-40-c",
           "filename": "onerom-lab-fire-40-c-0.4.1.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.1/onerom-lab-fire-40-c-0.4.1.bin",
           "sha256": "152ac5a12c3efb360a58434c660340181ac3406edbc658bc60c0fc5e697a87f0"
         }
       ]
@@ -231,96 +269,115 @@
         {
           "name": "no-board",
           "filename": "onerom-lab-no-board-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-no-board-0.4.0.bin",
           "sha256": "f1d3e74eecf13386cac3f621cefe164cabf0c21e063ee941c032a4d805447244"
         },
         {
           "name": "fire-24-a",
           "filename": "onerom-lab-fire-24-a-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-a-0.4.0.bin",
           "sha256": "08be95f84242b0688edddc4a1b66eaa2a88b8c603fc19e565e050746c37811de"
         },
         {
           "name": "fire-24-c",
           "filename": "onerom-lab-fire-24-c-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-c-0.4.0.bin",
           "sha256": "b0b2f1125c0fe019898b0aff5205a3c8afa7b04c4bba821eb93765b2794a5c0c"
         },
         {
           "name": "fire-24-d",
           "filename": "onerom-lab-fire-24-d-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-d-0.4.0.bin",
           "sha256": "225dd1d24305baccc277780813782837d516bb31488fa79138e5e5a013ff8b67"
         },
         {
           "name": "fire-24-e",
           "filename": "onerom-lab-fire-24-e-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-e-0.4.0.bin",
           "sha256": "0c04155cfce2ce1f747314d8254882c709d2aea784fc18598641f974a8c18151"
         },
         {
           "name": "fire-24-eadb01",
           "filename": "onerom-lab-fire-24-eadb01-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-eadb01-0.4.0.bin",
           "sha256": "2861ab54168b9652e8e852f33d49f216438353e9666d09c45579825791cae21a"
         },
         {
           "name": "fire-24-f",
           "filename": "onerom-lab-fire-24-f-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-f-0.4.0.bin",
           "sha256": "40dd9f4c925f0cfee47b91c9770623006b3bf29a6a2da2e281a6d5e05e6ea419"
         },
         {
           "name": "fire-24-g",
           "filename": "onerom-lab-fire-24-g-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-g-0.4.0.bin",
           "sha256": "ff1fd5342ff79e054a86021f173b3bb0244e5147f63e5c9f7783a02e6536cb2f"
         },
         {
           "name": "fire-24-usb-b",
           "filename": "onerom-lab-fire-24-usb-b-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-24-usb-b-0.4.0.bin",
           "sha256": "fb349afb42f868dca1ad814a72c4c4cc03914851ecdf3d2ee914a2f1b07738b8"
         },
         {
           "name": "fire-28-a",
           "filename": "onerom-lab-fire-28-a-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-28-a-0.4.0.bin",
           "sha256": "5c3b7c31e6e245f1d0b86750c2c74fa579b9fd2f5bf875437a8609a7a91a5f59"
         },
         {
           "name": "fire-28-b",
           "filename": "onerom-lab-fire-28-b-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-28-b-0.4.0.bin",
           "sha256": "945147eac98a7882fc3a64f329e98958a48dd483640613e33d1e68e4817c9d96"
         },
         {
           "name": "fire-28-c",
           "filename": "onerom-lab-fire-28-c-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-28-c-0.4.0.bin",
           "sha256": "31d4e7f904bbb6e2e4c5ea64bb728777c2390e102a9e121e550bd52f0c6ab3c0"
         },
         {
           "name": "fire-28-d",
           "filename": "onerom-lab-fire-28-d-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-28-d-0.4.0.bin",
           "sha256": "0e346759126c76282b1734d74202323b8a23df374a42369dfe4cb484a0a8d683"
         },
         {
           "name": "fire-32-a",
           "filename": "onerom-lab-fire-32-a-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-32-a-0.4.0.bin",
           "sha256": "cbc1070b54ca467e961bfa4b2c9f9722181e28d4b0f107669b9056c0b02d44f4"
         },
         {
           "name": "fire-32-b",
           "filename": "onerom-lab-fire-32-b-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-32-b-0.4.0.bin",
           "sha256": "eab16fdba7e4740b43d31756c2d85488b38c30472405f70aa6264a0789e74ed0"
         },
         {
           "name": "fire-32-c",
           "filename": "onerom-lab-fire-32-c-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-32-c-0.4.0.bin",
           "sha256": "e45a4d7bdf48d5d909d29429a79ddeb7a9d486474f0e8fa8dc84d825b85d9304"
         },
         {
           "name": "fire-40-a",
           "filename": "onerom-lab-fire-40-a-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-40-a-0.4.0.bin",
           "sha256": "729ae513f8dff9fcd97bec1b6fc7574d726f87d634d7fabeb91913cc0893240b"
         },
         {
           "name": "fire-40-b",
           "filename": "onerom-lab-fire-40-b-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-40-b-0.4.0.bin",
           "sha256": "52d552b4e08ff21b5846642fe71df92c8695bdcd7df803fd07f3c8e93e36a6c9"
         },
         {
           "name": "fire-40-c",
           "filename": "onerom-lab-fire-40-c-0.4.0.bin",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/lab-v0.4.0/onerom-lab-fire-40-c-0.4.0.bin",
           "sha256": "b39ca241573c9bc510c21eaae163584a44e518b613e866a433d7193e37ad63c7"
         }
       ]

@@ -45,6 +45,11 @@
       "name": "ostrich",
       "type": "user",
       "path": "user/ostrich"
+    },
+    {
+      "name": "pin-diagnostics",
+      "type": "user",
+      "path": "user/pin-diagnostics"
     }
   ]
 }

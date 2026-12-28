@@ -1,14 +1,56 @@
 {
   "version": 1,
   "latest": {
-    "x86_64-pc-windows-msvc": "0.7.3",
-    "x86_64-unknown-linux-gnu": "0.7.3",
-    "aarch64-unknown-linux-gnu": "0.7.3",
-    "universal-apple-darwin": "0.7.3",
-    "aarch64-pc-windows-msvc": "0.7.3",
-    "arm-unknown-linux-gnueabihf": "0.7.3"
+    "x86_64-pc-windows-msvc": "0.7.4",
+    "x86_64-unknown-linux-gnu": "0.7.4",
+    "aarch64-unknown-linux-gnu": "0.7.4",
+    "universal-apple-darwin": "0.7.4",
+    "aarch64-pc-windows-msvc": "0.7.4",
+    "arm-unknown-linux-gnueabihf": "0.7.4"
   },
   "releases": [
+    {
+      "version": "0.7.4",
+      "path": "v0.7.4",
+      "platforms": [
+        {
+          "target": "aarch64-pc-windows-msvc",
+          "filename": "onerom-cli-win-0.7.4-arm64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.4/onerom-cli-win-0.7.4-arm64.zip",
+          "sha256": "5137da9048253529d9e9b4c292aca93681716c9b4b9b7e5552efcd26e1da83e9"
+        },
+        {
+          "target": "aarch64-unknown-linux-gnu",
+          "filename": "onerom-cli_0.7.4-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.4/onerom-cli_0.7.4-1_arm64.deb",
+          "sha256": "e5e6850615bbd41b1a3a3fa965739db0bd730b8badac6aa4480366e693747461"
+        },
+        {
+          "target": "arm-unknown-linux-gnueabihf",
+          "filename": "onerom-cli_0.7.4-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.4/onerom-cli_0.7.4-1_armhf.deb",
+          "sha256": "bbe3f3e75092f420ed53e7638ff2052b179d66532a9703ba8a4de4cc73b5c4c8"
+        },
+        {
+          "target": "universal-apple-darwin",
+          "filename": "onerom-cli-mac-0.7.4.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.4/onerom-cli-mac-0.7.4.zip",
+          "sha256": "d3df4a7313abb638d095775bcce92ff1768ea0c1d6272e5c4f66b5bf5062507a"
+        },
+        {
+          "target": "x86_64-pc-windows-msvc",
+          "filename": "onerom-cli-win-0.7.4-x86_64.zip",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.4/onerom-cli-win-0.7.4-x86_64.zip",
+          "sha256": "a0a3b95251473029c8419d6f71f7c93e89974bb440c8883d4a5b98c8db7c5526"
+        },
+        {
+          "target": "x86_64-unknown-linux-gnu",
+          "filename": "onerom-cli_0.7.4-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/cli-v0.7.4/onerom-cli_0.7.4-1_amd64.deb",
+          "sha256": "0486a4b95f89d12c4692ef31fb706662b8c007d483abb9331b1a8eef8239e907"
+        }
+      ]
+    },
     {
       "version": "0.7.3",
       "path": "v0.7.3",

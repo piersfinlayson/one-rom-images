@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "display_name": "One ROM Host Off",
+  "display_name": "Host Off",
   "description": "Puts a USB powered One ROM into standby while the host is switched off",
   "author": "Tony Atkins",
   "source": "https://github.com/BarelyBooting/one-rom-host-off",

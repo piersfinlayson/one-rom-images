@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "display_name": "One ROM Host Off",
+  "description": "Puts a USB powered One ROM into standby while the host is switched off",
+  "author": "Tony Atkins",
+  "source": "https://github.com/BarelyBooting/one-rom-host-off",
+  "license": "MIT",
+  "latest": "0.1.0",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "path": "v0.1.0",
+      "filename": "plugin.bin",
+      "sha256": "738f6c2b4877d7af3fd0f068fe6265eca72fd9b87632c2035c775485ed0ebdcb",
+      "api_version": 1,
+      "plugin_type": "user",
+      "min_fw_version": "0.8.0"
+    }
+  ]
+}

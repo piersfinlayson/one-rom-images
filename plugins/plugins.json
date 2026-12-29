@@ -50,6 +50,11 @@
       "name": "pin-diagnostics",
       "type": "user",
       "path": "user/pin-diagnostics"
+    },
+    {
+      "name": "host-off",
+      "type": "user",
+      "path": "user/host-off"
     }
   ]
 }

@@ -55,6 +55,11 @@
       "name": "host-off",
       "type": "user",
       "path": "user/host-off"
+    },
+    {
+      "name": "activity",
+      "type": "user",
+      "path": "user/activity"
     }
   ]
 }

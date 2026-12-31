@@ -1,14 +1,56 @@
 {
   "version": 1,
   "latest": {
-    "x86_64-pc-windows-msvc": "0.2.8",
-    "x86_64-unknown-linux-gnu": "0.2.8",
-    "aarch64-unknown-linux-gnu": "0.2.8",
-    "universal-apple-darwin": "0.2.8",
-    "aarch64-pc-windows-msvc": "0.2.8",
-    "arm-unknown-linux-gnueabihf": "0.2.8"
+    "x86_64-pc-windows-msvc": "0.2.9",
+    "x86_64-unknown-linux-gnu": "0.2.9",
+    "aarch64-unknown-linux-gnu": "0.2.9",
+    "universal-apple-darwin": "0.2.9",
+    "aarch64-pc-windows-msvc": "0.2.9",
+    "arm-unknown-linux-gnueabihf": "0.2.9"
   },
   "releases": [
+    {
+      "version": "0.2.9",
+      "path": "v0.2.9",
+      "platforms": [
+        {
+          "target": "aarch64-pc-windows-msvc",
+          "filename": "onerom-studio_0.2.9_arm64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.9/onerom-studio_0.2.9_arm64-setup.exe",
+          "sha256": "d73167141cf58c1700da8c48026d27f5c5b524a6324b8767e5bdc99ae06c5686"
+        },
+        {
+          "target": "aarch64-unknown-linux-gnu",
+          "filename": "onerom-studio_0.2.9-1_arm64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.9/onerom-studio_0.2.9-1_arm64.deb",
+          "sha256": "76079464d976f620c21b1c2d729e906848ae54663f9f3616e8d632b3e2926379"
+        },
+        {
+          "target": "arm-unknown-linux-gnueabihf",
+          "filename": "onerom-studio_0.2.9-1_armhf.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.9/onerom-studio_0.2.9-1_armhf.deb",
+          "sha256": "10b3f4223d6a09b69a05a48276ccf1234a8e64d0e31edd9ae58c8be800eed20b"
+        },
+        {
+          "target": "universal-apple-darwin",
+          "filename": "One_ROM_Studio_0.2.9.dmg",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.9/One_ROM_Studio_0.2.9.dmg",
+          "sha256": "4deefb06b9678c9d6c2496b6e3117eea3af8c152c7405212a6b3e3566a2949e2"
+        },
+        {
+          "target": "x86_64-pc-windows-msvc",
+          "filename": "onerom-studio_0.2.9_x64-setup.exe",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.9/onerom-studio_0.2.9_x64-setup.exe",
+          "sha256": "acc12052bc0d6ab32d33dcda4b0a8e9c339fd07b594c8fc19319cc07415b7c89"
+        },
+        {
+          "target": "x86_64-unknown-linux-gnu",
+          "filename": "onerom-studio_0.2.9-1_amd64.deb",
+          "url": "https://github.com/piersfinlayson/one-rom/releases/download/studio-v0.2.9/onerom-studio_0.2.9-1_amd64.deb",
+          "sha256": "7d54a3eca30e0412777d01004161e0fcf5d24f015f6ffda0c6d383be161bb6e5"
+        }
+      ]
+    },
     {
       "version": "0.2.8",
       "path": "v0.2.8",

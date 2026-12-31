@@ -88,6 +88,22 @@
           "sha256": "dd42397c449ffe4acc341783b540c7d4a2062f961862a9fe3b5ea27ffc77390a"
         }
       ]
+    },
+    {
+      "version": "0.8.3",
+      "path": "v0.8.3",
+      "files": [
+        {
+          "paper": "a4",
+          "filename": "onerom-compatibility-0.8.3-a4.pdf",
+          "sha256": "df2b7fc69e55488da8609609a08638101cc0e76f803802431a8414f461b14122"
+        },
+        {
+          "paper": "letter",
+          "filename": "onerom-compatibility-0.8.3-letter.pdf",
+          "sha256": "79cc7b0bdd845d2c76a47642aa5e34133035ddc002a653d5b04b058d4269d38c"
+        }
+      ]
     }
   ]
 }

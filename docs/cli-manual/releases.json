@@ -184,6 +184,22 @@
           "sha256": "0a404b9e575a94afa9ce1331f01c454b8fe6e5c351fc6165237726e71f4854be"
         }
       ]
+    },
+    {
+      "version": "0.7.5",
+      "path": "v0.7.5",
+      "files": [
+        {
+          "paper": "a4",
+          "filename": "onerom-cli-manual-0.7.5-a4.pdf",
+          "sha256": "05cafaaf672b9a6744d5ed2028613312ed75206959b94b8a69829de69d179b47"
+        },
+        {
+          "paper": "letter",
+          "filename": "onerom-cli-manual-0.7.5-letter.pdf",
+          "sha256": "d85ada5443c3ed56cf0b1ff1e0c10036797d5dee4a82f8b2c750c9c6452b3478"
+        }
+      ]
     }
   ]
 }

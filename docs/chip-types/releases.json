@@ -88,6 +88,22 @@
           "sha256": "722e727f047dce8becc3cf71aae4a8597f7f00e7f10d47a9350e72e3cb569d65"
         }
       ]
+    },
+    {
+      "version": "0.8.3",
+      "path": "v0.8.3",
+      "files": [
+        {
+          "paper": "a4",
+          "filename": "onerom-chip-types-0.8.3-a4.pdf",
+          "sha256": "90dbcf3155fd2602e56645dd8f1eae1afda131282e412f11aea64739605d641f"
+        },
+        {
+          "paper": "letter",
+          "filename": "onerom-chip-types-0.8.3-letter.pdf",
+          "sha256": "b5c639dad52a879cf81201f8ebba2ae99f1976a119b05f552dd6d18931ec5662"
+        }
+      ]
     }
   ]
 }
